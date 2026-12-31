@@ -1,0 +1,11 @@
+# Keep secrets, builds and local files out of this repository
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.key
+*.apk
+*.aab
+.DS_Store
+Thumbs.db
