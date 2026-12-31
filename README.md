@@ -1,8 +1,22 @@
+![Space Punch: every asteroid is a drum](media/banner.jpg)
+
 # Space Punch
 
 **Punch asteroids to the beat. Every rock you hit is a drum in the song.**
 
+### [Download the game](../../releases/latest) · [Watch the trailer](media/space-punch-trailer.mp4)
+
+[![Gameplay: glowing gloves smash asteroids in time with the music](media/gameplay.webp)](media/space-punch-trailer.mp4)
+
 Space Punch is a VR rhythm game where you are the drummer. Asteroids fly at you in time with the music. Punch one on the beat and you play that drum in the song. Miss it and the music goes muffled until you find the beat again.
+
+## Screenshots
+
+| Deep Space | Lunar Base | Mars Outpost |
+|:---:|:---:|:---:|
+| ![Both gloves smash rocks under a ringed planet](media/deep-space.jpg) | ![Gloves and flying rocks in front of a rocket on the Moon](media/lunar-base.jpg) | ![A perfect hit among the red rocks of Mars](media/mars-outpost.jpg) |
+| **Cyber World** | **Paper Sketch** | **The Garage** |
+| ![Rocks fly down a neon grid toward a purple city](media/cyber-world.jpg) | ![Rocks break apart in a hand-drawn town](media/paper-sketch.jpg) | ![The daily free spin in the workshop](media/garage.jpg) |
 
 ## What's in it
 
@@ -27,7 +41,7 @@ This is the download page for the game. The source code is not included.
 
 ## Credits
 
-Made by [Tap 4 Technologies](https://www.tap4technologies.com) in Orlando, Florida.
+Made by Danny Tapia and [Tap 4 Technologies](https://www.tap4technologies.com) in Orlando, Florida.
 
 The game uses work by these artists. The full list is in the game under Settings.
 
