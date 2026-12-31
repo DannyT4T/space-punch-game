@@ -4,9 +4,9 @@
 
 **Punch asteroids to the beat. Every rock you hit is a drum in the song.**
 
-### [Download the game](../../releases/latest) · [Watch the trailer](media/space-punch-trailer.mp4)
+### [Download the game](../../releases/latest) · [Download the trailer (9 MB)](../../raw/main/media/space-punch-trailer.mp4)
 
-[![Gameplay: glowing gloves smash asteroids in time with the music](media/gameplay.webp)](media/space-punch-trailer.mp4)
+[![Gameplay: glowing gloves smash asteroids in time with the music](media/gameplay.webp)](../../raw/main/media/space-punch-trailer.mp4)
 
 Space Punch is a VR rhythm game where you are the drummer. Asteroids fly at you in time with the music. Punch one on the beat and you play that drum in the song. Miss it and the music goes muffled until you find the beat again.
 
